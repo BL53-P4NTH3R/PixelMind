@@ -1,0 +1,420 @@
+{
+ "weeks": [
+  {
+   "week": 1,
+   "title": "Basic Image Processing",
+   "build": "Foundations",
+   "path": "Week-01-Basic-Image-Processing/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 2,
+   "title": "Feature Detection and Matching",
+   "build": "Foundations",
+   "path": "Week-02-Feature-Detection-Matching/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 3,
+   "title": "Contour Detection and Shape Recognition",
+   "build": "Foundations",
+   "path": "Week-03-Contour-Detection-Shape-Recognition/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 4,
+   "title": "Color Segmentation and Tracking",
+   "build": "Foundations",
+   "path": "Week-04-Color-Segmentation-Tracking/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 5,
+   "title": "Face Detection with Haar Cascades",
+   "build": "Foundations",
+   "path": "Week-05-Face-Detection-Haar-Cascades/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 6,
+   "title": "CNN Image Classification (MNIST)",
+   "build": "Foundations",
+   "path": "Week-06-CNN-Image-Classification/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 7,
+   "title": "Transfer Learning Web App (102 flowers)",
+   "build": "Foundations",
+   "path": "Week-07-Transfer-Learning-Web-App/",
+   "date": null,
+   "done": true
+  },
+  {
+   "week": 8,
+   "title": "See the problem and collect real drains",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-08-See-the-problem-and-collect-real-drains.md",
+   "date": "2027-01-04",
+   "done": false
+  },
+  {
+   "week": 9,
+   "title": "Labels and a first detector",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-09-Labels-and-a-first-detector.md",
+   "date": "2027-01-11",
+   "done": false
+  },
+  {
+   "week": 10,
+   "title": "Find out why it fails",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-10-Find-out-why-it-fails.md",
+   "date": "2027-01-18",
+   "done": false
+  },
+  {
+   "week": 11,
+   "title": "From boxes to area blocked",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-11-From-boxes-to-area-blocked.md",
+   "date": "2027-01-25",
+   "done": false
+  },
+  {
+   "week": 12,
+   "title": "Platform v0 goes live",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-12-Platform-v0-goes-live.md",
+   "date": "2027-02-01",
+   "done": false
+  },
+  {
+   "week": 13,
+   "title": "The domain gap experiment",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-13-The-domain-gap-experiment.md",
+   "date": "2027-02-08",
+   "done": false
+  },
+  {
+   "week": 14,
+   "title": "Video, counting and a report",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-14-Video-counting-and-a-report.md",
+   "date": "2027-02-15",
+   "done": false
+  },
+  {
+   "week": 15,
+   "title": "Ship DrainSight and catch up",
+   "build": "DrainSight",
+   "path": "builds/1-drainsight/weeks/Week-15-Ship-DrainSight-and-catch-up.md",
+   "date": "2027-02-22",
+   "done": false
+  },
+  {
+   "week": 16,
+   "title": "What a camera really measures",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-16-What-a-camera-really-measures.md",
+   "date": "2027-03-01",
+   "done": false
+  },
+  {
+   "week": 17,
+   "title": "Metric scale from a printed tag",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-17-Metric-scale-from-a-printed-tag.md",
+   "date": "2027-03-08",
+   "done": false
+  },
+  {
+   "week": 18,
+   "title": "Two views, by hand",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-18-Two-views-by-hand.md",
+   "date": "2027-03-15",
+   "done": false
+  },
+  {
+   "week": 19,
+   "title": "A pipeline you can trust",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-19-A-pipeline-you-can-trust.md",
+   "date": "2027-03-22",
+   "done": false
+  },
+  {
+   "week": 20,
+   "title": "Classical against feed-forward",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-20-Classical-against-feed-forward.md",
+   "date": "2027-03-29",
+   "done": false
+  },
+  {
+   "week": 21,
+   "title": "Splats and surfaces",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-21-Splats-and-surfaces.md",
+   "date": "2027-04-05",
+   "done": false
+  },
+  {
+   "week": 22,
+   "title": "Measure in the browser",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-22-Measure-in-the-browser.md",
+   "date": "2027-04-12",
+   "done": false
+  },
+  {
+   "week": 23,
+   "title": "Ship SiteScan and catch up",
+   "build": "SiteScan",
+   "path": "builds/2-sitescan/weeks/Week-23-Ship-SiteScan-and-catch-up.md",
+   "date": "2027-04-19",
+   "done": false
+  },
+  {
+   "week": 24,
+   "title": "Uncertainty, in two dimensions",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-24-Uncertainty-in-two-dimensions.md",
+   "date": "2027-04-26",
+   "done": false
+  },
+  {
+   "week": 25,
+   "title": "Score a trajectory properly",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-25-Score-a-trajectory-properly.md",
+   "date": "2027-05-03",
+   "done": false
+  },
+  {
+   "week": 26,
+   "title": "Run a real VIO system",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-26-Run-a-real-VIO-system.md",
+   "date": "2027-05-10",
+   "done": false
+  },
+  {
+   "week": 27,
+   "title": "Is it honest in good light?",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-27-Is-it-honest-in-good-light.md",
+   "date": "2027-05-17",
+   "done": false
+  },
+  {
+   "week": 28,
+   "title": "Turn the lights down",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-28-Turn-the-lights-down.md",
+   "date": "2027-05-24",
+   "done": false
+  },
+  {
+   "week": 29,
+   "title": "Try to fix it cheaply",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-29-Try-to-fix-it-cheaply.md",
+   "date": "2027-05-31",
+   "done": false
+  },
+  {
+   "week": 30,
+   "title": "Real darkness",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-30-Real-darkness.md",
+   "date": "2027-06-07",
+   "done": false
+  },
+  {
+   "week": 31,
+   "title": "DriftCheck on the web",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-31-DriftCheck-on-the-web.md",
+   "date": "2027-06-14",
+   "done": false
+  },
+  {
+   "week": 32,
+   "title": "Write it up and catch up",
+   "build": "DriftCheck",
+   "path": "builds/3-driftcheck/weeks/Week-32-Write-it-up-and-catch-up.md",
+   "date": "2027-06-21",
+   "done": false
+  },
+  {
+   "week": 33,
+   "title": "Put a camera on AUTO-DIR",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-33-Put-a-camera-on-AUTO-DIR.md",
+   "date": "2027-06-28",
+   "done": false
+  },
+  {
+   "week": 34,
+   "title": "A drain to drive through",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-34-A-drain-to-drive-through.md",
+   "date": "2027-07-05",
+   "done": false
+  },
+  {
+   "week": 35,
+   "title": "Detector as a ROS 2 node",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-35-Detector-as-a-ROS-2-node.md",
+   "date": "2027-07-12",
+   "done": false
+  },
+  {
+   "week": 36,
+   "title": "Pin findings to the map",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-36-Pin-findings-to-the-map.md",
+   "date": "2027-07-19",
+   "done": false
+  },
+  {
+   "week": 37,
+   "title": "From rover to website",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-37-From-rover-to-website.md",
+   "date": "2027-07-26",
+   "done": false
+  },
+  {
+   "week": 38,
+   "title": "Small enough for the Pi",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-38-Small-enough-for-the-Pi.md",
+   "date": "2027-08-02",
+   "done": false
+  },
+  {
+   "week": 39,
+   "title": "Look again when unsure",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-39-Look-again-when-unsure.md",
+   "date": "2027-08-09",
+   "done": false
+  },
+  {
+   "week": 40,
+   "title": "Ship RoverEyes and catch up",
+   "build": "RoverEyes",
+   "path": "builds/4-rovereyes/weeks/Week-40-Ship-RoverEyes-and-catch-up.md",
+   "date": "2027-08-16",
+   "done": false
+  },
+  {
+   "week": 41,
+   "title": "An arm that picks one block",
+   "build": "SortArm",
+   "path": "builds/5-sortarm/weeks/Week-41-An-arm-that-picks-one-block.md",
+   "date": "2027-08-23",
+   "done": false
+  },
+  {
+   "week": 42,
+   "title": "See waste in a pile",
+   "build": "SortArm",
+   "path": "builds/5-sortarm/weeks/Week-42-See-waste-in-a-pile.md",
+   "date": "2027-08-30",
+   "done": false
+  },
+  {
+   "week": 43,
+   "title": "Where to grip",
+   "build": "SortArm",
+   "path": "builds/5-sortarm/weeks/Week-43-Where-to-grip.md",
+   "date": "2027-09-06",
+   "done": false
+  },
+  {
+   "week": 44,
+   "title": "The whole chain",
+   "build": "SortArm",
+   "path": "builds/5-sortarm/weeks/Week-44-The-whole-chain.md",
+   "date": "2027-09-13",
+   "done": false
+  },
+  {
+   "week": 45,
+   "title": "Learn it from examples",
+   "build": "SortArm",
+   "path": "builds/5-sortarm/weeks/Week-45-Learn-it-from-examples.md",
+   "date": "2027-09-20",
+   "done": false
+  },
+  {
+   "week": 46,
+   "title": "Ship SortArm and catch up",
+   "build": "SortArm",
+   "path": "builds/5-sortarm/weeks/Week-46-Ship-SortArm-and-catch-up.md",
+   "date": "2027-09-27",
+   "done": false
+  },
+  {
+   "week": 47,
+   "title": "Listen first",
+   "build": "Field Pilot",
+   "path": "builds/6-field-pilot/weeks/Week-47-Listen-first.md",
+   "date": "2027-10-04",
+   "done": false
+  },
+  {
+   "week": 48,
+   "title": "Make it dependable",
+   "build": "Field Pilot",
+   "path": "builds/6-field-pilot/weeks/Week-48-Make-it-dependable.md",
+   "date": "2027-10-11",
+   "done": false
+  },
+  {
+   "week": 49,
+   "title": "Reports people can sign",
+   "build": "Field Pilot",
+   "path": "builds/6-field-pilot/weeks/Week-49-Reports-people-can-sign.md",
+   "date": "2027-10-18",
+   "done": false
+  },
+  {
+   "week": 50,
+   "title": "The field trial",
+   "build": "Field Pilot",
+   "path": "builds/6-field-pilot/weeks/Week-50-The-field-trial.md",
+   "date": "2027-10-25",
+   "done": false
+  },
+  {
+   "week": 51,
+   "title": "Write the paper",
+   "build": "Field Pilot",
+   "path": "builds/6-field-pilot/weeks/Week-51-Write-the-paper.md",
+   "date": "2027-11-01",
+   "done": false
+  },
+  {
+   "week": 52,
+   "title": "Close the loop",
+   "build": "Field Pilot",
+   "path": "builds/6-field-pilot/weeks/Week-52-Close-the-loop.md",
+   "date": "2027-11-08",
+   "done": false
+  }
+ ]
+}

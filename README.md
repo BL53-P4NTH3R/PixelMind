@@ -3,137 +3,74 @@
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green)
 ![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
-![YOLO](https://img.shields.io/badge/YOLO-Object%20Detection-yellow)
+![ROS 2](https://img.shields.io/badge/ROS%202-Robotics-yellow)
 ![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
 
 ## 📖 About This Repository
-This repository documents a year-long journey to master Computer Vision (CV). Following a structured **52-week roadmap**, this project covers a progressive series of standalone projects that build in complexity—from basic filtering to 3D reconstruction, SLAM, and autonomous systems.
+PixelMind is a year of computer vision, aimed at robots that can see. Weeks 01 to 07 cover the foundations. Weeks 08 to 52 are six real builds that share one website. Each build solves a problem, answers a research question and ships something a stranger can use.
 
-The goal is to build a comprehensive portfolio demonstrating expertise in traditional CV, deep learning, and real-world application domains like healthcare, robotics, and AR/VR.
+**Start here:** [Roadmap](ROADMAP.md) · [How to keep going](HABIT.md) · [Log](LOG.md)
 
-## ✍️ Medium Series
-I am documenting the entire 52-week process, technical challenges, and UI/UX design decisions in a dedicated Medium series.
+## 📊 Progress
 
-[**📖 Read the Full Series Here**](YOUR_MEDIUM_SERIES_LINK_HERE)
+<!-- pm:summary -->
+`███░░░░░░░░░░░░░░░░░` **7 of 52 weeks**
 
-* **Why follow?** I break down the code, explain the math, and share the real-world constraints faced during implementation.
+**Now:** [Week 08, See the problem and collect real drains](builds/1-drainsight/weeks/Week-08-See-the-problem-and-collect-real-drains.md) (DrainSight)
 
-## 🛠️ Tech Stack & Tools
-The projects leverage a wide range of industry-standard tools and libraries:
-* **Languages:** Python, C++ (optional for SLAM/Robotics).
-* **Core CV:** OpenCV, NumPy, PIL.
-* **Deep Learning:** PyTorch, torchvision, Ultralytics YOLO (v8), TensorFlow Lite.
-* **Specialized Libs:** MediaPipe, Open3D, Tesseract OCR, Detectron2, Hugging Face Transformers.
-* **Deployment/App:** FastAPI, Streamlit, Docker, ARCore/ARKit, Raspberry Pi/Jetson.
+**Logged since January 2027:** 0 hours, 0 weeks
+<!-- /pm:summary -->
+
+## 🛠️ The Builds
+
+| Build | What it does | Weeks |
+| :--- | :--- | :--- |
+| **[DrainSight](builds/1-drainsight/README.md)** | Find what is blocking a drain from a photo or video | 08-15 |
+| **[SiteScan](builds/2-sitescan/README.md)** | Measure a real place from a phone video | 16-23 |
+| **[DriftCheck](builds/3-driftcheck/README.md)** | Does a robot know when it is lost in the dark? | 24-32 |
+| **[RoverEyes](builds/4-rovereyes/README.md)** | Give AUTO-DIR a camera that matters | 33-40 |
+| **[SortArm](builds/5-sortarm/README.md)** | See waste, pick it, put it in the right bin | 41-46 |
+| **[Field Pilot](builds/6-field-pilot/README.md)** | Put it in front of someone who needs it | 47-52 |
+
+## 🧱 Foundations
+
+| Week | Project |
+| :--- | :--- |
+| 01 | [Basic Image Processing](Week-01-Basic-Image-Processing/README.md) |
+| 02 | [Feature Detection and Matching](Week-02-Feature-Detection-Matching/README.md) |
+| 03 | [Contour Detection and Shape Recognition](Week-03-Contour-Detection-Shape-Recognition/README.md) |
+| 04 | [Color Segmentation and Tracking](Week-04-Color-Segmentation-Tracking/README.md) |
+| 05 | [Face Detection with Haar Cascades](Week-05-Face-Detection-Haar-Cascades/README.md) |
+| 06 | [CNN Image Classification (MNIST)](Week-06-CNN-Image-Classification/README.md) |
+| 07 | [Transfer Learning Web App (102 flowers)](Week-07-Transfer-Learning-Web-App/README.md) |
 
 ## 📂 Repository Structure
-Each week is organized into its own directory containing the source code, notebooks, and requirements.
 
 ```text
-52-Weeks-Computer-Vision/
-├── Week-01-Basic-Image-Processing/
-├── Week-02-Feature-Detection-Matching/
-...
-├── Week-52-Capstone-Project/
-├── data/              # Shared datasets (gitignored if large)
-├── utils/             # Helper scripts used across multiple weeks
-└── README.md
+PixelMind/
+├── Week-01-... to Week-07-...   # Foundations, one folder per week
+├── builds/                      # One folder per build
+│   └── 1-drainsight/
+│       ├── README.md            # Problem, question, data, tools, risks
+│       ├── PAPERS.md            # Reading list with status
+│       └── weeks/               # One page per week
+├── templates/                   # Paper note, experiment, build review
+├── tools/pm.py                  # Progress tracker
+├── docs/                        # Old topics, review of Weeks 01-07
+├── ROADMAP.md
+├── HABIT.md
+└── LOG.md
 ```
 
-## 🗺️ The Roadmap
+## ✍️ Writing
+I write about the builds, the maths and what went wrong on [Medium](https://medium.com/@blue-panther).
 
-### Phase 1: Foundations (Weeks 1-8)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 01 | **Basic Image Processing** (Filters & Edges) | OpenCV, NumPy | ⬜ |
-| 02 | **Feature Detection & Matching** (SIFT/ORB) | OpenCV (features2d) | ⬜ |
-| 03 | **Contour Detection & Shape Recognition** | OpenCV (findContours) | ⬜ |
-| 04 | **Color Segmentation & Tracking** | OpenCV (inRange) | ⬜ |
-| 05 | **Face Detection with Haar Cascades** | OpenCV (CascadeClassifier) | ⬜ |
-| 06 | **CNN Image Classification** (MNIST/CIFAR) | PyTorch | ⬜ |
-| 07 | **Transfer Learning Web App** (Plant Disease) | PyTorch, Flask/Streamlit | ⬜ |
-| 08 | **Real-Time Object Detection** (YOLO) | Ultralytics YOLO | ⬜ |
+## 📚 General References
 
-### Phase 2: Segmentation & Tracking (Weeks 9-13)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 09 | **Semantic Segmentation** (UNet/FCN) | PyTorch, Albumentations | ⬜ |
-| 10 | **Instance Segmentation** (Mask R-CNN) | Detectron2 / Torchvision | ⬜ |
-| 11 | **Multi-Object Tracking in Video** | YOLO, SORT/DeepSORT | ⬜ |
-| 12 | **Human Pose Estimation** | OpenPose / MediaPipe | ⬜ |
-| 13 | **Hand Gesture Recognition** | MediaPipe Hands | ⬜ |
-
-### Phase 3: Applied CV Applications (Weeks 14-20)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 14 | **Autonomous Driving: Lane & Sign Detection** | OpenCV, HoughLines | ⬜ |
-| 15 | **Medical Imaging Diagnosis** (X-ray/MRI) | PyTorch, Grad-CAM | ⬜ |
-| 16 | **Augmented Reality** (Marker-based) | OpenCV (ArUco) | ⬜ |
-| 17 | **OCR App** (Document Scanning) | Tesseract / PyTorch | ⬜ |
-| 18 | **Face Recognition & Deepfake Demo** | face_recognition, dlib | ⬜ |
-| 19 | **Retail Analytics Dashboard** (People Counting) | YOLO, Plotly/Streamlit | ⬜ |
-| 20 | **Advanced Face Recognition System** | DeepFace / FaceNet | ⬜ |
-
-### Phase 4: 3D Vision & Robotics (Weeks 21-24)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 21 | **3D Reconstruction from Multiple Views** | Open3D, OpenCV | ⬜ |
-| 22 | **SLAM** (Simultaneous Localization & Mapping) | ORB-SLAM, RTAB-Map | ⬜ |
-| 23 | **Robotics: Vision-Based Navigation** | ROS, Gazebo/PyBullet | ⬜ |
-| 24 | **Reinforcement Learning with Visual Input** | OpenAI Gym, DQN | ⬜ |
-
-### Phase 5: Generative AI & Mobile (Weeks 25-30)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 25 | **Neural Style Transfer** (Artistic Filters) | PyTorch (VGG) | ⬜ |
-| 26 | **GANs: Image Generation** | DCGAN / StyleGAN | ⬜ |
-| 27 | **Image/Video Captioning** (CV + NLP) | PyTorch (CNN+LSTM) | ⬜ |
-| 28 | **AR Navigation Mobile App** | ARCore/ARKit, Unity | ⬜ |
-| 29 | **Panoramic Image Stitching** | OpenCV Stitcher | ⬜ |
-| 30 | **Image Super-Resolution** | SRGAN / EDSR | ⬜ |
-
-### Phase 6: Advanced Deployment & Analysis (Weeks 31-40)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 31 | **Advanced Segmentation** (Cityscapes) | DeepLabv3+ | ⬜ |
-| 32 | **Domain Adaptation in Vision** | CycleGAN / CORAL | ⬜ |
-| 33 | **Edge Deployment** (Raspberry Pi/Jetson) | TFLite / TensorRT | ⬜ |
-| 34 | **Mobile App with On-Device CV** | Android/iOS, TFLite | ⬜ |
-| 35 | **Vision as a Web Service** (REST API) | FastAPI, Docker | ⬜ |
-| 36 | **Video Anomaly Detection** | Autoencoders | ⬜ |
-| 37 | **Human Action Recognition** | 3D CNN / Transformers | ⬜ |
-| 38 | **Face Animation / Motion Transfer** | First-Order Motion | ⬜ |
-| 39 | **3D Object Detection** (Lidar + Camera) | PointPillars | ⬜ |
-| 40 | **Satellite Image Analysis** | GDAL, PyTorch | ⬜ |
-
-### Phase 7: Specialization & Capstone (Weeks 41-52)
-| Week | Project Title | Key Tools | Status |
-| :--- | :--- | :--- | :--- |
-| 41 | **Medical Image Segmentation** (3D MRI/CT) | MONAI, 3D U-Net | ⬜ |
-| 42 | **Visual Question Answering (VQA)** | Transformers, VQA v2 | ⬜ |
-| 43 | **Explainable AI in Vision** | Captum, LIME | ⬜ |
-| 44 | **Vision for E-Commerce** (Virtual Try-On) | OpenCV, Siamese Nets | ⬜ |
-| 45 | **Robot Pick-and-Place Vision** | PyBullet / ROS | ⬜ |
-| 46 | **AR Filter** (Mixed Reality) | MediaPipe, ARKit | ⬜ |
-| 47 | **Sports Video Analytics** | Tracking, Pose Est. | ⬜ |
-| 48 | **Wildlife / Environmental Monitoring** | Object Detection | ⬜ |
-| 49 | **Multi-Camera Integration** | OpenCV, Multithreading | ⬜ |
-| 50 | **Real-Time Distributed Vision Pipeline** | GStreamer, ZeroMQ | ⬜ |
-| 51 | **Large-Scale CV & Cloud Deployment** | AWS/GCP, Spark | ⬜ |
-| 52 | **Capstone Project: Integrated CV System** | Full Stack CV | ⬜ |
-
-
-## 📚 References & Resources
-This roadmap was inspired by industry trends and expert collections. The following resources provide additional context and guidance for the projects in this repository:
-
-* **Ultralytics YOLO Documentation** - [Official Docs](https://docs.ultralytics.com/)
-    * *Primary resource for real-time object detection tasks (Weeks 8, 11, 19).*
-* **DataCamp** - [19 Computer Vision Projects From Beginner to Advanced](https://www.datacamp.com/blog/computer-vision-projects)
-    * *Source for project difficulty scaling and foundational concepts.*
-* **DigitalOcean** - [11 Computer Vision Projects to Master Real-World Applications](https://www.digitalocean.com/resources/articles/computer-vision-projects)
-    * *Guide for applying CV to practical domains like healthcare and security.*
-* **Analytics Vidhya** - [30 Computer Vision Projects for 2025](https://www.analyticsvidhya.com/blog/2025/01/computer-vision-projects/)
-    * *Insights on future trends and advanced project ideas.*
+* [Szeliski, *Computer Vision: Algorithms and Applications*](https://szeliski.org/Book/)
+* [Hartley and Zisserman, *Multiple View Geometry*](https://www.robots.ox.ac.uk/~vgg/hzbook/)
+* [OpenCV documentation](https://docs.opencv.org/)
+* Each build has its own [reading list](ROADMAP.md#the-builds).
 
 ## 📄 License
 Distributed under the MIT License. See `LICENSE` for more information.
